@@ -27,7 +27,7 @@ Desenvolver uma solução que simplifique a divisão de contas entre participant
 - Os participantes podem consultar seus respectivos consumos e valores.
 - A taxa de serviço é configurada conforme as regras definidas para o estabelecimento.
 - O Conta Justa não processa pagamentos.
-- O pagamento é realizado diretamente no estabelecimento, e o encerramento da conta depende da confirmação do responsável.
+- O pagamento é realizado diretamente no estabelecimento. Após a confirmação do pagamento pelo estabelecimento, o sistema permite o encerramento da conta.
 
 ## Documentação do projeto
 
@@ -65,7 +65,14 @@ conta-justa/
 │   │   └── painel-administrativo/
 │   └── README.md
 ├── 03-fluxogramas/
-│   ├── FLX-001 a FLX-008
+│   ├── FLX-001
+│   ├── FLX-002
+│   ├── FLX-003
+│   ├── FLX-004
+│   ├── FLX-005
+│   ├── FLX-006
+│   ├── FLX-007
+│   ├── FLX-008
 │   └── README.md
 └── README.md
 ```
